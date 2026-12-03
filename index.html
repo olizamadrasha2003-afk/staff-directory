@@ -59,7 +59,11 @@ main{width:100%;max-width:980px;margin:24px auto 0;padding:24px 22px 44px;border
   <div class="modal"><button class="modal-close" type="button" aria-label="বন্ধ করুন" onclick="closeDetails()">×</button><div id="modalContent"></div></div>
 </div>
 <main id="directory"></main>
-<footer>এক ফাইলের অফলাইন ডিরেক্টরি • তথ্য পরিবর্তন করতে HTML ফাইলের ভেতরের তালিকা সম্পাদনা করুন</footer>
+<footer style="margin-top: 24px; padding-bottom: 30px; text-align: center;">
+  <button type="button" onclick="if(navigator.share){navigator.share({title:'জামি‘আতুল অলিজা স্টাফ ডিরেক্টরি',text:'সকল শিক্ষক ও স্টাফদের নম্বর একসাথে পেতে লিংকটি সংরক্ষণ করুন:',url:'https://olizamadrasha2003-afk.github.io/staff-directory/'});}else{navigator.clipboard.writeText('https://olizamadrasha2003-afk.github.io/staff-directory/');alert('লিংক কপি হয়েছে! এখন যেকোনো গ্রুপে পেস্ট করে শেয়ার করুন।');}" style="background: #e0e5ec; color: #1f663e; border: none; padding: 12px 26px; border-radius: 16px; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer; box-shadow: 6px 6px 12px #b8bec7, -6px -6px 12px #ffffff;">
+    📤 ডিরেক্টরি লিংক শেয়ার করুন
+  </button>
+</footer>
 <script>
 const staff = [
   {
@@ -226,7 +230,7 @@ const staff = [
     "section": "কিতাব বিভাগ",
     "serial": "২১",
     "name": "মাওলানা মাহদী হাসান দা. বা.",
-    "role": "মুহাদ্দিস",
+    "role": "মুহাদ্দিস, যিম্মাদার কুতুখানা",
     "phone": "০১৭১৯-৩৮০৪৮৮",
     "facebook": "https://www.facebook.com/mahdi.hasan.50160"
   },
@@ -642,7 +646,7 @@ const staff = [
     "section": "অন্যান্য স্টাফ",
     "serial": "০২",
     "name": "মুহা: কবির হুসাইন",
-    "role": "প্রধান বাবুচির্",
+    "role": "প্রধান বাবুর্চি",
     "phone": "০১৯৯১-২৭৭২৯১",
     "facebook": ""
   },
@@ -650,7 +654,7 @@ const staff = [
     "section": "অন্যান্য স্টাফ",
     "serial": "০৩",
     "name": "মুহা: রুহুল আমীন",
-    "role": "সহঃ প্রধান বাবুচির্",
+    "role": "সহঃ প্রধান বাবুর্চি",
     "phone": "০১৩১৫-৯২৭৬০৪",
     "facebook": ""
   },
@@ -658,7 +662,7 @@ const staff = [
     "section": "অন্যান্য স্টাফ",
     "serial": "০৪",
     "name": "মুহা: ইসলাম উদ্দীন",
-    "role": "সহকারী বাবুচির্",
+    "role": "সহকারী বাবুর্চি",
     "phone": "০১৮৮৪-৭৪১৭৩৩",
     "facebook": ""
   },
@@ -666,7 +670,7 @@ const staff = [
     "section": "অন্যান্য স্টাফ",
     "serial": "০৫",
     "name": "মুহা: জামাল মিয়া",
-    "role": "সহকারী বাবুচির্",
+    "role": "সহকারী বাবুর্চি",
     "phone": "০১৭২০-৮৩১০২৪",
     "facebook": ""
   },
